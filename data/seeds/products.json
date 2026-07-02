@@ -1,0 +1,23 @@
+[
+    {
+        "code": "1001",
+        "name": "Notebook Dell Latitude",
+        "ncm": "84713012",
+        "cfop": "5102",
+        "price": 25000.00
+    },
+    {
+        "code": "1002",
+        "name": "Monitor Dell 27",
+        "ncm": "85285200",
+        "cfop": "5102",
+        "price": 1800.00
+    },
+    {
+        "code": "1003",
+        "name": "Mouse Logitech",
+        "ncm": "84716053",
+        "cfop": "5102",
+        "price": 120.00
+    }
+]
