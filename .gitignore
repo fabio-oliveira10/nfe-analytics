@@ -1,18 +1,30 @@
-# Ambiente virtual
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
 .venv/
 venv/
+env/
 
-# Cache do Python
-__pycache__/
-*.pyc
+# Pytest
+.pytest_cache/
 
-# Arquivos gerados automaticamente
-data/input/*
-data/output/*
-
-# Mantém as pastas no Git
-!data/input/.gitkeep
-!data/output/.gitkeep
-
-# Configurações do VS Code
+# IDE
 .vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated audit files
+data/output/*.xlsx
+data/output/*.csv
+
+# Generated XML test data
+data/input/*.xml
+
+# OS
+.DS_Store
+Thumbs.db

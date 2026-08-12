@@ -1,14 +1,17 @@
 [
     {
         "cnpj": "44444444000144",
-        "name": "Empresa Alpha Ltda"
+        "name": "Empresa Alpha Ltda",
+        "uf": "SP"
     },
     {
         "cnpj": "55555555000155",
-        "name": "Empresa Beta Ltda"
+        "name": "Empresa Beta Ltda",
+        "uf": "RJ"
     },
     {
         "cnpj": "66666666000166",
-        "name": "Empresa Gama Ltda"
+        "name": "Empresa Gama Ltda",
+        "uf": "MG"
     }
 ]

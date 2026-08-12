@@ -1,14 +1,17 @@
 [
     {
         "cnpj": "11111111000111",
-        "name": "Dell Computadores"
+        "name": "Dell Computadores",
+        "uf": "SP"
     },
     {
         "cnpj": "22222222000122",
-        "name": "Lenovo Brasil"
+        "name": "Lenovo Brasil",
+        "uf": "MG"
     },
     {
         "cnpj": "33333333000133",
-        "name": "HP Brasil"
+        "name": "HP Brasil",
+        "uf": "PR"
     }
 ]

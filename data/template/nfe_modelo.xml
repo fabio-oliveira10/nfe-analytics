@@ -12,11 +12,19 @@
         <emit>
             <CNPJ>11111111000111</CNPJ>
             <xNome>Dell Computadores</xNome>
+
+            <enderEmit>
+                <UF>SP</UF>
+            </enderEmit>
         </emit>
 
         <dest>
             <CNPJ>22222222000122</CNPJ>
             <xNome>Empresa Alpha Ltda</xNome>
+
+            <enderDest>
+                <UF>SP</UF>
+            </enderDest>
         </dest>
 
         <det nItem="1">
@@ -31,11 +39,31 @@
 
                 <CFOP>5102</CFOP>
 
+                <uCom>UN</uCom>
+
                 <qCom>5</qCom>
+
+                <vUnCom>5000.00</vUnCom>
 
                 <vProd>25000.00</vProd>
 
             </prod>
+            
+            <imposto>
+
+                <ICMS>
+
+                    <CST>00</CST>
+
+                    <vBC>25000.00</vBC>
+
+                    <pICMS>18.00</pICMS>
+
+                    <vICMS>4500.00</vICMS>
+
+                </ICMS>
+
+            </imposto>
 
         </det>
 
